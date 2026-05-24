@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Olivia's Baby Shower</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&family=Pinyon+Script&family=Great+Vibes&display=swap" rel="stylesheet">
+    
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Splash Screen with Video -->
+    <div id="splash-screen" class="splash-screen">
+        <video id="splash-video" class="splash-video" autoplay muted playsinline>
+            <source src="splash.mp4" type="video/mp4">
+        </video>
+    </div>
+
+    <!-- Main Invitation Container -->
+    <div id="main-content" class="main-content">
+        <div class="invitation-wrapper">
+            
+            <!-- Section 1: Main Announcement -->
+            <section class="section section-hero">
+                <div class="section-inner">
+                    <!-- Bow at top -->
+                    <div class="bow-container bow-top">
+                        <img src="bow_2.png" alt="Decorative bow" class="bow-image">
+                    </div>
+
+                    <!-- Main Title -->
+                    <div class="hero-text">
+                        <p class="please-join">PLEASE JOIN US FOR A</p>
+                        <h1 class="main-title">
+                            <span class="title-baby">BABY</span>
+                            <span class="title-shower">Shower</span>
+                        </h1>
+                        
+                        <!-- Decorative divider -->
+                        <div class="divider-horizontal">
+                            <span class="divider-line"></span>
+                            <span class="divider-heart">♥</span>
+                            <span class="divider-line"></span>
+                        </div>
+
+                        <!-- Honoree -->
+                        <div class="honoree-container">
+                            <p class="honoree-label">HONORING</p>
+                            <p class="honoree-name">Olivia Johnson</p>
+                        </div>
+                    </div>
+
+                    <!-- Baby Carriage -->
+                    <div class="carriage-container">
+                        <img src="carriage.png" alt="Vintage baby carriage" class="carriage-image">
+                    </div>
+
+                    <!-- Tagline -->
+                    <p class="tagline">A LITTLE ONE IS ON THE WAY,<br>LET'S CELEBRATE BEFORE THE BIG DAY!</p>
+
+                    <!-- Three Info Cards -->
+                    <div class="info-trio">
+                        <div class="info-card info-card-date">
+                            <div class="info-icon">
+                                <svg viewBox="0 0 64 64" class="clock-icon">
+                                    <circle cx="32" cy="32" r="28" fill="none" stroke="currentColor" stroke-width="2"/>
+                                    <line x1="32" y1="12" x2="32" y2="28" stroke="currentColor" stroke-width="2"/>
+                                    <line x1="32" y1="32" x2="45" y2="40" stroke="currentColor" stroke-width="2"/>
+                                </svg>
+                            </div>
+                            <h3>DATE & TIME</h3>
+                            <p>Saturday, June 14, 2026<br>at 2:00 PM</p>
+                        </div>
+
+                        <div class="info-card info-card-location">
+                            <div class="info-icon">
+                                <svg viewBox="0 0 64 64" class="location-icon">
+                                    <path d="M32 8c-8 0-14 6-14 14 0 8 14 28 14 28s14-20 14-28c0-8-6-14-14-14z" fill="none" stroke="currentColor" stroke-width="2"/>
+                                    <circle cx="32" cy="22" r="4" fill="currentColor"/>
+                                </svg>
+                            </div>
+                            <h3>LOCATION</h3>
+                            <p>The Light Room<br>123 Blossom Lane<br>New York, NY</p>
+                        </div>
+
+                        <div class="info-card info-card-registry">
+                            <div class="info-icon">
+                                <svg viewBox="0 0 64 64" class="carriage-icon">
+                                    <ellipse cx="32" cy="45" rx="20" ry="6" fill="none" stroke="currentColor" stroke-width="2"/>
+                                    <path d="M20 35 Q20 25 32 20 Q44 25 44 35" fill="none" stroke="currentColor" stroke-width="2"/>
+                                    <circle cx="22" cy="45" r="4" fill="none" stroke="currentColor" stroke-width="2"/>
+                                    <circle cx="42" cy="45" r="4" fill="none" stroke="currentColor" stroke-width="2"/>
+                                </svg>
+                            </div>
+                            <h3>REGISTRY</h3>
+                            <p>Registered at<br>Amazon & Babylist</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Ribbon Divider with RSVP Banner -->
+            <div class="ribbon-divider">
+                <div class="ribbon-bow">
+                    <img src="bow_2.png" alt="Decorative ribbon bow" class="ribbon-bow-image">
+                </div>
+                <p class="rsvp-banner">KINDLY RSVP BY MAY 20, 2026</p>
+                <p class="rsvp-subtitle">RSVP DETAILS WILL BE SHARED WITH GUESTS</p>
+            </div>
+
+            <!-- Section 2: The Details (Right Panel Style) -->
+            <section class="section section-details">
+                <div class="section-inner details-panel">
+                    <div class="details-header">
+                        <p class="details-subtitle">the</p>
+                        <h2 class="details-title">DETAILS</h2>
+                        <div class="divider-horizontal">
+                            <span class="divider-line"></span>
+                            <span class="divider-heart">♥</span>
+                            <span class="divider-line"></span>
+                        </div>
+                    </div>
+
+                    <div class="details-content">
+                        <div class="detail-item">
+                            <div class="detail-icon">
+                                <svg viewBox="0 0 64 64" class="clock-icon">
+                                    <circle cx="32" cy="32" r="28" fill="none" stroke="currentColor" stroke-width="2"/>
+                                    <line x1="32" y1="12" x2="32" y2="28" stroke="currentColor" stroke-width="2"/>
+                                    <line x1="32" y1="32" x2="45" y2="40" stroke="currentColor" stroke-width="2"/>
+                                </svg>
+                            </div>
+                            <div class="detail-text">
+                                <h4>DATE & TIME</h4>
+                                <p>Saturday, June 14, 2026<br>at 2:00 PM</p>
+                            </div>
+                        </div>
+
+                        <div class="detail-item">
+                            <div class="detail-icon">
+                                <svg viewBox="0 0 64 64" class="location-icon">
+                                    <path d="M32 8c-8 0-14 6-14 14 0 8 14 28 14 28s14-20 14-28c0-8-6-14-14-14z" fill="none" stroke="currentColor" stroke-width="2"/>
+                                    <circle cx="32" cy="22" r="4" fill="currentColor"/>
+                                </svg>
+                            </div>
+                            <div class="detail-text">
+                                <h4>LOCATION</h4>
+                                <p>The Light Room<br>123 Blossom Lane<br>New York, NY</p>
+                            </div>
+                        </div>
+
+                        <div class="detail-item">
+                            <div class="detail-icon">
+                                <svg viewBox="0 0 64 64" class="carriage-icon">
+                                    <ellipse cx="32" cy="45" rx="20" ry="6" fill="none" stroke="currentColor" stroke-width="2"/>
+                                    <path d="M20 35 Q20 25 32 20 Q44 25 44 35" fill="none" stroke="currentColor" stroke-width="2"/>
+                                    <circle cx="22" cy="45" r="4" fill="none" stroke="currentColor" stroke-width="2"/>
+                                    <circle cx="42" cy="45" r="4" fill="none" stroke="currentColor" stroke-width="2"/>
+                                </svg>
+                            </div>
+                            <div class="detail-text">
+                                <h4>REGISTRY</h4>
+                                <p>Registered at<br>Amazon & Babylist</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 3: A Note on Gifts -->
+            <section class="section section-gifts">
+                <div class="section-inner gifts-panel">
+                    <div class="gifts-header">
+                        <p class="gifts-subtitle">A NOTE ON</p>
+                        <h2 class="gifts-title">GIFTS</h2>
+                        <div class="divider-horizontal">
+                            <span class="divider-line"></span>
+                            <span class="divider-heart">♥</span>
+                            <span class="divider-line"></span>
+                        </div>
+                    </div>
+
+                    <div class="gifts-text">
+                        <p>Your presence is the<br>greatest gift of all.<br><br>However, if you wish to<br>honor the mom-to-be,<br>a contribution to her registry<br>would be greatly appreciated.</p>
+                    </div>
+
+                    <div class="gifts-bow">
+                        <img src="bow_2.png" alt="Decorative bow" class="bow-image">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 4: Bottom Cards Row -->
+            <section class="section section-cards">
+                <div class="cards-container">
+                    
+                    <!-- RSVP Card -->
+                    <div class="card card-rsvp">
+                        <div class="card-inner">
+                            <h3 class="card-title-small">KINDLY</h3>
+                            <h2 class="card-title-large">RSVP</h2>
+                            <div class="divider-horizontal">
+                                <span class="divider-line"></span>
+                                <span class="divider-heart">♥</span>
+                                <span class="divider-line"></span>
+                            </div>
+                            
+                            <p class="card-date">BY MAY 20, 2026</p>
+
+                            <form class="rsvp-form">
+                                <div class="form-field">
+                                    <label>M _______________________</label>
+                                </div>
+
+                                <div class="form-field checkbox-field">
+                                    <label>
+                                        <input type="radio" name="attendance" value="accepts">
+                                        JOYFULLY ACCEPTS
+                                    </label>
+                                </div>
+
+                                <div class="form-field checkbox-field">
+                                    <label>
+                                        <input type="radio" name="attendance" value="declines">
+                                        REGRETFULLY DECLINES
+                                    </label>
+                                </div>
+
+                                <div class="form-field">
+                                    <label>NUMBER ATTENDING ______</label>
+                                </div>
+                            </form>
+
+                            <div class="card-footer">
+                                <div class="monogram-plaid">
+                                    <div class="plaid-bg"></div>
+                                    <div class="monogram-circle">
+                                        <img src="logo.png" alt="OJ Monogram" class="monogram-image">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Thank You Card -->
+                    <div class="card card-thank-you">
+                        <div class="card-inner">
+                            <h2 class="card-title-script">Thank You</h2>
+                            <div class="divider-horizontal">
+                                <span class="divider-line"></span>
+                                <span class="divider-heart">♥</span>
+                                <span class="divider-line"></span>
+                            </div>
+                            
+                            <p class="card-message">WE CAN'T WAIT TO<br>CELEBRATE WITH YOU!</p>
+
+                            <div class="thank-you-bow">
+                                <img src="bow_2.png" alt="Decorative bow" class="bow-image">
+                            </div>
+
+                            <div class="card-footer">
+                                <div class="plaid-bg"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Beginning Card -->
+                    <div class="card card-beginning">
+                        <div class="card-inner">
+                            <div class="beginning-monogram">
+                                <div class="monogram-wreath">
+                                    <div class="wreath-circle">
+                                        <img src="logo.png" alt="OJ Monogram" class="monogram-image">
+                                    </div>
+                                </div>
+                                <div class="monogram-bow">
+                                    <img src="bow_2.png" alt="Decorative bow" class="bow-image">
+                                </div>
+                                <div class="plaid-bg"></div>
+                            </div>
+
+                            <p class="beginning-text">A SWEET BEGINNING<br>IS ALMOST HERE</p>
+                            <div class="divider-horizontal">
+                                <span class="divider-heart">♥</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

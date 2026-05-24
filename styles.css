@@ -1,0 +1,948 @@
+/* ============================================
+   BABY SHOWER INVITATION - CSS STYLESHEET
+   Vintage Elegance | Premium Digital Experience
+   ============================================ */
+
+/* CSS Variables */
+:root {
+    --color-cream: #F5F2EB;
+    --color-dark: #1A1A1A;
+    --color-light-gray: #D4D0C8;
+    --color-border: #8B8680;
+    --font-serif-display: 'Playfair Display', serif;
+    --font-serif-body: 'Cormorant Garamond', serif;
+    --font-script: 'Pinyon Script', cursive;
+    --font-great-vibes: 'Great Vibes', cursive;
+}
+
+/* Reset & Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-serif-body), serif;
+    background-color: var(--color-cream);
+    color: var(--color-dark);
+    line-height: 1.8;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+img,
+video,
+svg {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ============================================
+   SPLASH SCREEN
+   ============================================ */
+.splash-screen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: var(--color-cream);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    opacity: 1;
+}
+
+.splash-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* ============================================
+   MAIN CONTENT
+   ============================================ */
+.main-content {
+    opacity: 0;
+    position: relative;
+    z-index: 1;
+}
+
+.invitation-wrapper {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: var(--color-cream);
+    position: relative;
+}
+
+/* ============================================
+   SECTIONS
+   ============================================ */
+.section {
+    position: relative;
+    margin-bottom: 0;
+}
+
+.section-inner {
+    position: relative;
+    padding: 60px 50px;
+    text-align: center;
+}
+
+/* Section 1: Hero */
+.section-hero {
+    border: 3px solid var(--color-dark);
+    border-bottom: none;
+    padding-bottom: 80px;
+    position: relative;
+}
+
+.section-hero .section-inner {
+    padding: 60px 50px;
+}
+
+.bow-container {
+    margin-bottom: 40px;
+}
+
+.bow-top {
+    animation: float-gentle 3s ease-in-out infinite;
+    display: inline-block;
+}
+
+.bow-image {
+    width: 50px;
+    height: auto;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+}
+
+/* Hero Text */
+.hero-text {
+    margin-bottom: 50px;
+}
+
+.please-join {
+    font-family: var(--font-serif-body);
+    font-size: 16px;
+    letter-spacing: 3px;
+    font-weight: 500;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.main-title {
+    margin: 30px 0;
+}
+
+.title-baby {
+    display: block;
+    font-family: var(--font-serif-display);
+    font-size: 140px;
+    font-weight: 700;
+    letter-spacing: 8px;
+    line-height: 1;
+    margin-bottom: 10px;
+}
+
+.title-shower {
+    display: block;
+    font-family: var(--font-great-vibes);
+    font-size: 120px;
+    font-weight: 400;
+    line-height: 1;
+    margin-left: 40px;
+}
+
+/* Dividers */
+.divider-horizontal {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.divider-line {
+    flex: 0 1 40px;
+    height: 1px;
+    background-color: var(--color-dark);
+}
+
+.divider-heart {
+    font-size: 18px;
+    color: var(--color-dark);
+}
+
+/* Honoree */
+.honoree-container {
+    margin: 40px 0 50px 0;
+}
+
+.honoree-label {
+    font-family: var(--font-serif-body);
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.honoree-name {
+    font-family: var(--font-great-vibes);
+    font-size: 80px;
+    font-weight: 400;
+    line-height: 1;
+}
+
+/* Carriage */
+.carriage-container {
+    margin: 50px 0;
+    display: flex;
+    justify-content: center;
+}
+
+.carriage-image {
+    max-width: 300px;
+    height: auto;
+    filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.1));
+}
+
+/* Tagline */
+.tagline {
+    font-family: var(--font-serif-body);
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin: 50px 0;
+    line-height: 1.6;
+}
+
+/* Info Trio */
+.info-trio {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 60px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.info-card {
+    flex: 1;
+    min-width: 150px;
+    text-align: center;
+}
+
+.info-icon {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 15px;
+    color: var(--color-dark);
+}
+
+.clock-icon,
+.location-icon,
+.carriage-icon {
+    width: 40px;
+    height: 40px;
+}
+
+.info-card h3 {
+    font-family: var(--font-serif-body);
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.info-card p {
+    font-family: var(--font-serif-body);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* ============================================
+   RIBBON DIVIDER
+   ============================================ */
+.ribbon-divider {
+    border: 3px solid var(--color-dark);
+    border-top: none;
+    border-bottom: none;
+    background-color: var(--color-dark);
+    padding: 40px 50px;
+    text-align: center;
+    position: relative;
+}
+
+.ribbon-bow {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+    animation: float-gentle 3s ease-in-out infinite;
+}
+
+.ribbon-bow-image {
+    width: 80px;
+    height: auto;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+}
+
+.rsvp-banner {
+    font-family: var(--font-serif-body);
+    font-size: 16px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--color-cream);
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.rsvp-subtitle {
+    font-family: var(--font-serif-body);
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--color-light-gray);
+    font-weight: 400;
+}
+
+/* ============================================
+   SECTION 2: DETAILS
+   ============================================ */
+.section-details {
+    border: 3px solid var(--color-dark);
+    border-top: none;
+    border-bottom: none;
+}
+
+.details-panel {
+    padding: 60px 50px;
+}
+
+.details-header {
+    margin-bottom: 50px;
+}
+
+.details-subtitle {
+    font-family: var(--font-script);
+    font-size: 32px;
+    font-weight: 400;
+    margin-bottom: 5px;
+}
+
+.details-title {
+    font-family: var(--font-serif-display);
+    font-size: 80px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.details-content {
+    margin-top: 40px;
+}
+
+.detail-item {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 35px;
+    justify-content: center;
+    gap: 20px;
+}
+
+.detail-icon {
+    flex-shrink: 0;
+    color: var(--color-dark);
+    margin-top: 5px;
+}
+
+.detail-text {
+    text-align: left;
+    flex: 1;
+    max-width: 250px;
+}
+
+.detail-text h4 {
+    font-family: var(--font-serif-body);
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.detail-text p {
+    font-family: var(--font-serif-body);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* ============================================
+   SECTION 3: GIFTS
+   ============================================ */
+.section-gifts {
+    border: 3px solid var(--color-dark);
+    border-top: none;
+    border-bottom: none;
+}
+
+.gifts-panel {
+    padding: 60px 50px;
+}
+
+.gifts-header {
+    margin-bottom: 40px;
+}
+
+.gifts-subtitle {
+    font-family: var(--font-serif-body);
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.gifts-title {
+    font-family: var(--font-serif-display);
+    font-size: 80px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.gifts-text {
+    font-family: var(--font-serif-body);
+    font-size: 16px;
+    line-height: 1.8;
+    margin: 40px 0;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.gifts-bow {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+    animation: float-gentle 3s ease-in-out infinite;
+}
+
+/* ============================================
+   SECTION 4: CARDS
+   ============================================ */
+.section-cards {
+    border: 3px solid var(--color-dark);
+    border-top: none;
+}
+
+.cards-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+    padding: 40px 30px;
+}
+
+.card {
+    border: 3px solid var(--color-dark);
+    background-color: var(--color-cream);
+    position: relative;
+    min-height: 400px;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-inner {
+    padding: 40px 30px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    position: relative;
+    z-index: 2;
+}
+
+/* RSVP Card */
+.card-rsvp {
+    position: relative;
+}
+
+.card-title-small {
+    font-family: var(--font-serif-body);
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.card-title-large {
+    font-family: var(--font-serif-display);
+    font-size: 80px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    line-height: 1;
+}
+
+.card-date {
+    font-family: var(--font-serif-body);
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin: 30px 0;
+    font-weight: 500;
+}
+
+.rsvp-form {
+    margin: 20px 0;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-field {
+    margin: 12px 0;
+    font-family: var(--font-serif-body);
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.form-field label {
+    display: block;
+    cursor: pointer;
+}
+
+.checkbox-field input {
+    margin-right: 8px;
+    cursor: pointer;
+}
+
+/* Card Footer */
+.card-footer {
+    margin-top: auto;
+    position: relative;
+    margin-left: -30px;
+    margin-right: -30px;
+    margin-bottom: -40px;
+}
+
+/* Monogram with Plaid */
+.monogram-plaid,
+.monogram-wreath {
+    position: relative;
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.plaid-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: repeating-linear-gradient(
+        45deg,
+        transparent,
+        transparent 10px,
+        rgba(26, 26, 26, 0.1) 10px,
+        rgba(26, 26, 26, 0.1) 20px
+    );
+    background-color: #E8E5DC;
+}
+
+.monogram-circle,
+.wreath-circle {
+    width: 80px;
+    height: 80px;
+    border: 2px solid var(--color-dark);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--color-cream);
+    position: relative;
+    z-index: 2;
+    box-shadow: 0 0 0 15px rgba(212, 208, 200, 0.5);
+}
+
+.monogram-image {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+/* Thank You Card */
+.card-thank-you {
+    display: flex;
+    flex-direction: column;
+}
+
+.card-title-script {
+    font-family: var(--font-great-vibes);
+    font-size: 70px;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.card-message {
+    font-family: var(--font-serif-body);
+    font-size: 14px;
+    letter-spacing: 2px;
+    line-height: 1.8;
+    text-transform: uppercase;
+    margin: 30px 0;
+    flex: 1;
+}
+
+.thank-you-bow {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+    animation: float-gentle 3s ease-in-out infinite;
+}
+
+/* Beginning Card */
+.card-beginning .card-inner {
+    position: relative;
+}
+
+.beginning-monogram {
+    position: relative;
+    height: 180px;
+    margin-bottom: 20px;
+}
+
+.wreath-circle {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.monogram-bow {
+    position: absolute;
+    top: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    animation: float-gentle 3s ease-in-out infinite;
+}
+
+.beginning-text {
+    font-family: var(--font-serif-body);
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    line-height: 1.8;
+    margin: 20px 0;
+}
+
+/* ============================================
+   ANIMATIONS
+   ============================================ */
+
+/* Floating Effect */
+@keyframes float-gentle {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+
+/* Large tablets / small laptops */
+@media (max-width: 1024px) {
+    .invitation-wrapper {
+        margin: 0 20px;
+    }
+
+    .section-inner {
+        padding: 45px 35px;
+    }
+
+    .title-baby {
+        font-size: clamp(90px, 8vw, 120px);
+    }
+
+    .title-shower {
+        font-size: clamp(60px, 6vw, 90px);
+        margin-left: 30px;
+    }
+
+    .honoree-name {
+        font-size: clamp(50px, 6vw, 70px);
+    }
+
+    .details-title,
+    .gifts-title {
+        font-size: clamp(50px, 6vw, 70px);
+    }
+
+    .card-title-large {
+        font-size: clamp(50px, 6vw, 65px);
+    }
+
+    .cards-container {
+        padding: 35px 25px;
+    }
+
+    .card {
+        min-height: 340px;
+    }
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+    .section-inner {
+        padding: 40px 30px;
+    }
+
+    .title-baby {
+        font-size: 100px;
+        letter-spacing: 4px;
+    }
+
+    .title-shower {
+        font-size: 80px;
+    }
+
+    .honoree-name {
+        font-size: 60px;
+    }
+
+    .details-title,
+    .gifts-title {
+        font-size: 60px;
+    }
+
+    .card-title-large {
+        font-size: 60px;
+    }
+
+    .info-trio {
+        flex-direction: column;
+    }
+
+    .info-card {
+        min-width: auto;
+        width: 100%;
+    }
+
+    .cards-container {
+        grid-template-columns: 1fr;
+        padding: 30px 20px;
+        gap: 20px;
+    }
+
+    .detail-item {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .detail-text {
+        max-width: 100%;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    body {
+        font-size: 14px;
+    }
+
+    .section-hero {
+        border: 2px solid var(--color-dark);
+    }
+
+    .section-details,
+    .section-gifts,
+    .section-cards {
+        border: 2px solid var(--color-dark);
+    }
+
+    .card {
+        border: 2px solid var(--color-dark);
+        min-height: 330px;
+    }
+
+    .section-inner {
+        padding: 30px 20px;
+    }
+
+    .title-baby {
+        font-size: 70px;
+        letter-spacing: 2px;
+    }
+
+    .title-shower {
+        font-size: 50px;
+        margin-left: 20px;
+    }
+
+    .honoree-name {
+        font-size: 45px;
+    }
+
+    .carriage-image {
+        max-width: 180px;
+    }
+
+    .please-join {
+        font-size: 12px;
+    }
+
+    .divider-horizontal {
+        gap: 10px;
+        margin: 25px 0;
+    }
+
+    .info-trio {
+        gap: 15px;
+    }
+
+    .info-card h3 {
+        font-size: 11px;
+    }
+
+    .info-card p {
+        font-size: 12px;
+    }
+
+    .rsvp-banner,
+    .rsvp-subtitle,
+    .card-title-small,
+    .card-date {
+        font-size: 12px;
+    }
+
+    .gifts-text,
+    .card-message,
+    .detail-text p,
+    .detail-text h4 {
+        font-size: 13px;
+    }
+
+    .tagline {
+        font-size: 12px;
+        margin: 30px 0;
+    }
+
+    .details-title,
+    .gifts-title {
+        font-size: 50px;
+        letter-spacing: 2px;
+    }
+
+    .gifts-text {
+        font-size: 14px;
+    }
+
+    .card-title-large {
+        font-size: 50px;
+    }
+
+    .card-title-script {
+        font-size: 50px;
+    }
+
+    .monogram-circle,
+    .wreath-circle {
+        width: 70px;
+        height: 70px;
+    }
+
+    .monogram-image {
+        width: 50px;
+        height: 50px;
+    }
+
+    .cards-container {
+        padding: 20px 15px;
+        gap: 15px;
+    }
+
+    .card-inner {
+        padding: 25px 20px;
+    }
+
+    .bow-image {
+        width: 40px;
+    }
+
+    .ribbon-bow-image {
+        width: 60px;
+    }
+}
+
+/* Extra small mobile */
+@media (max-width: 360px) {
+    .section-inner {
+        padding: 25px 15px;
+    }
+
+    .title-baby {
+        font-size: 60px;
+    }
+
+    .title-shower {
+        font-size: 42px;
+        margin-left: 10px;
+    }
+
+    .honoree-name {
+        font-size: 38px;
+    }
+
+    .carriage-image {
+        max-width: 150px;
+    }
+
+    .cards-container {
+        padding: 20px 15px;
+    }
+}
+
+/* ============================================
+   ACCESSIBILITY
+   ============================================ */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+/* ============================================
+   PRINT STYLES
+   ============================================ */
+@media print {
+    #splash-screen {
+        display: none;
+    }
+
+    .main-content {
+        opacity: 1 !important;
+    }
+
+    body {
+        background-color: white;
+    }
+
+    .invitation-wrapper {
+        background-color: white;
+        box-shadow: none;
+    }
+}
